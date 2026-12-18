@@ -6,11 +6,14 @@ FurnishMe is a locally installable furniture storefront and administration syste
 - **Customers** manage their profile, check out by COD, view their own orders and print summaries and receipts. They can edit delivery details while an order is pending and unpaid.
 - **Administrators** manage products, categories and stock, import catalogue CSVs, review customers and messages, progress orders, record received COD and completed full cash refunds, and review Cash Activity and Business Analytics.
 
-## Install locally
+## Instructor: Start Here
 
-Use the [Docker guide](docs/docker-installation.md) or the [conventional PHP and XAMPP guide](docs/database-installation.md). Both use a dedicated empty MariaDB database, separate installer and runtime accounts, and an Apache or local PHP document root limited to `public/`.
+1. **Choose an installation path.** The [Docker guide](docs/docker-installation.md) is the guided option if you have a running Docker Engine with Linux containers and Compose; it supplies the documented PHP and MariaDB environment. Choose the [PHP and XAMPP guide](docs/database-installation.md#xampp-on-windows) if you prefer a conventional Windows setup and can configure PHP, MariaDB and Apache. Both require a dedicated empty database, separate installer and runtime accounts, and a document root limited to `public/`.
+2. **Choose the initial data.** The default Clean installation creates your Admin account and an empty catalogue, with no Customer or business history. Add products through Admin or the [Category](docs/category-csv-import.md) and [Product](docs/product-csv-import.md) templates. For fictional sample records, follow the [optional evaluation guide](docs/synthetic-evaluation.md) during initial preparation of a separate empty target; it cannot be added to an already populated installation.
+3. **Test both roles.** Create your own Admin username, email and password in the private setup terminal. Register your own Customer account on the storefront, then use separate browser profiles to test Customer and Admin workflows. For a Clean installation, create a category and in-stock product before testing checkout.
+4. **Expect image placeholders.** Restricted furniture photographs are not included in this public repository, so missing images may display localized placeholders. See [Media Setup](media-setup.md) for details.
 
-The default `clean-mmk-v3` setup prepares the schema, provisions one owner-chosen Admin, and starts with an empty catalogue and no Customer or business history. Use Admin forms or the [Category](docs/category-csv-import.md) and [Product](docs/product-csv-import.md) templates to add catalogue data. To exercise workflows with fictional records, follow the [optional evaluation guide](docs/synthetic-evaluation.md) on a separate clean installation.
+**Prerequisites and troubleshooting:** Docker needs Linux containers, Compose and network access to build its images; conventional setup needs 64-bit PHP 8.2 or newer with the extensions and MariaDB described in the [requirements](docs/database-installation.md#requirements-and-startup). Use a free loopback port. For an interrupted setup, check the installation status and recovery guidance in the [Docker guide](docs/docker-installation.md#3-create-the-first-administrator-finalize-and-start-the-site) or [conventional guide](docs/database-installation.md#existing-databases-and-partial-installation); do not retry schema preparation on a nonempty target.
 
 ## Develop and verify
 
@@ -37,5 +40,5 @@ image fallbacks when optional third-party or restricted media are absent.
 Use [scripts/install-media.ps1](scripts/install-media.ps1) only with the
 separate owner-approved private overlay.
 
-Use the [source distribution guide](docs/source-distribution.md) and [media permission record](docs/image-credits.md) before preparing a GitHub payload. The restored project images include files with unresolved redistribution rights. Keep third-party notices with bundled assets and leave held assets out of distribution until cleared. FurnishMe has no general open-source licence at this stage. Public hosting is cancelled.
+Use the [source distribution guide](docs/source-distribution.md) and [media permission record](docs/image-credits.md) before preparing a GitHub payload. Some original project images have unresolved redistribution rights and are excluded from the public source. Keep third-party notices with bundled assets and leave held assets out of distribution until cleared. FurnishMe has no general open-source licence at this stage. Public hosting is cancelled.
 
