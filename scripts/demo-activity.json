@@ -1,0 +1,1895 @@
+{
+  "customers": [
+    {
+      "name": "သီရိအောင်",
+      "alias": "thiri.aung",
+      "joined": -7689540
+    },
+    {
+      "name": "မေသက်ထား",
+      "alias": "may.thet.htar",
+      "joined": -7430340
+    },
+    {
+      "name": "ဇင်မင်းထက်",
+      "alias": "zin.min.htet",
+      "joined": -7171140
+    },
+    {
+      "name": "ခင်ဆုဝေ",
+      "alias": "khin.su.wai",
+      "joined": -6911940
+    },
+    {
+      "name": "အောင်မြတ်သူ",
+      "alias": "aung.myat.thu",
+      "joined": -6652740
+    },
+    {
+      "name": "နန်းဝတ်ရည်",
+      "alias": "nan.wut.yi",
+      "joined": -6393540
+    },
+    {
+      "name": "သူရကျော်",
+      "alias": "thura.kyaw",
+      "joined": -6134340
+    },
+    {
+      "name": "သဇင်ဖြူ",
+      "alias": "thazin.phyu",
+      "joined": -5875140
+    },
+    {
+      "name": "နေမျိုးစိုး",
+      "alias": "nay.myo.soe",
+      "joined": -5615940
+    },
+    {
+      "name": "မြတ်နိုးခင်",
+      "alias": "myat.noe.khin",
+      "joined": -5356740
+    },
+    {
+      "name": "လင်းထက်အောင်",
+      "alias": "lin.htet.aung",
+      "joined": -5097540
+    },
+    {
+      "name": "ယုယုမွန်",
+      "alias": "yu.yu.mon",
+      "joined": -4838340
+    },
+    {
+      "name": "ကျော်စွာဝင်း",
+      "alias": "kyaw.swar.win",
+      "joined": -4579140
+    },
+    {
+      "name": "ထက်ရတနာ",
+      "alias": "htet.yadana",
+      "joined": -4319940
+    },
+    {
+      "name": "စိုးမင်းဦး",
+      "alias": "soe.min.oo",
+      "joined": -4060740
+    },
+    {
+      "name": "ခင်သီတာ",
+      "alias": "khin.thida",
+      "joined": -3801540
+    },
+    {
+      "name": "အေးမြတ်နွယ်",
+      "alias": "aye.myat.nwe",
+      "joined": -3542340
+    },
+    {
+      "name": "အောင်ကိုလတ်",
+      "alias": "aung.ko.latt",
+      "joined": -3283140
+    },
+    {
+      "name": "ဝတ်မှုံဖြူ",
+      "alias": "wut.hmone.phyu",
+      "joined": -3023940
+    },
+    {
+      "name": "ရဲထွန်းနိုင်",
+      "alias": "ye.htun.naing",
+      "joined": -2764740
+    },
+    {
+      "name": "ဇာခြည်မိုး",
+      "alias": "zar.chi.moe",
+      "joined": -2505540
+    },
+    {
+      "name": "သက်ပိုင်ထွန်း",
+      "alias": "thet.paing.htun",
+      "joined": -2246340
+    },
+    {
+      "name": "ရွှေရည်ဝင်း",
+      "alias": "shwe.yi.win",
+      "joined": -1987140
+    },
+    {
+      "name": "မိုးပြည့်စုံ",
+      "alias": "moe.pyae.sone",
+      "joined": -1727940
+    },
+    {
+      "name": "သော်ဇင်လတ်",
+      "alias": "thaw.zin.latt",
+      "joined": -1468740
+    },
+    {
+      "name": "နွယ်နီစိုး",
+      "alias": "nwe.ni.soe",
+      "joined": -1209540
+    },
+    {
+      "name": "ဟန်မင်းဇော်",
+      "alias": "han.min.zaw",
+      "joined": -950340
+    },
+    {
+      "name": "ဝင်းလက်ဖြိုး",
+      "alias": "win.latt.phyo",
+      "joined": -691140
+    },
+    {
+      "name": "ခင်မြတ်မိုး",
+      "alias": "khin.myat.moe",
+      "joined": -431940
+    },
+    {
+      "name": "အိသန္တာ",
+      "alias": "ei.thandar",
+      "joined": -172740
+    }
+  ],
+  "staff": {
+    "name": "မင်းဇော်ဦး",
+    "alias": "min.zaw.oo",
+    "joined": -7689540
+  },
+  "orders": [
+    {
+      "customer": 0,
+      "placed": -7689000,
+      "updated": -7687500,
+      "status": "completed",
+      "phone": "09 ••• •• 594",
+      "address": "Flat 3B, Thazin Court, Padauk Garden Lane, Hlaing Township, Yangon, Myanmar",
+      "notes": "Call first if the delivery time changes.",
+      "items": {
+        "FM-CAT-WRD-001": 3
+      }
+    },
+    {
+      "customer": 0,
+      "placed": -7573800,
+      "updated": -7572300,
+      "status": "completed",
+      "phone": "09 ••• •• 594",
+      "address": "Flat 3B, Thazin Court, Padauk Garden Lane, Hlaing Township, Yangon, Myanmar",
+      "notes": "A morning delivery would be best.",
+      "items": {
+        "FM-CAT-SOF-001": 2
+      },
+      "paid": -7571700
+    },
+    {
+      "customer": 0,
+      "placed": -7487220,
+      "updated": -7485720,
+      "status": "completed",
+      "phone": "09 ••• •• 594",
+      "address": "Flat 3B, Thazin Court, Padauk Garden Lane, Hlaing Township, Yangon, Myanmar",
+      "notes": "အဆောက်အအုံရှေ့မှာ လာတွေ့ပါမယ်။",
+      "items": {
+        "FM-CAT-TBL-006": 1
+      },
+      "paid": -7485120,
+      "refund": {
+        "paid_out": -7484520,
+        "reason": "The finish was damaged on arrival."
+      }
+    },
+    {
+      "customer": 1,
+      "placed": -7314840,
+      "updated": -7313340,
+      "status": "cancelled",
+      "phone": "09 ••• •• 888",
+      "address": "No. 28, Mya Nadi Lane, ground floor, Tamwe Township, Yangon, Myanmar",
+      "notes": "Please bring the assembly instructions.",
+      "items": {
+        "FM-CAT-CHR-004": 1
+      }
+    },
+    {
+      "customer": 1,
+      "placed": -7227840,
+      "updated": -7226340,
+      "status": "completed",
+      "phone": "09 ••• •• 888",
+      "address": "No. 28, Mya Nadi Lane, ground floor, Tamwe Township, Yangon, Myanmar",
+      "notes": "Use the entrance beside the stairwell.",
+      "items": {
+        "FM-CAT-TBL-001": 1,
+        "FM-CAT-DSK-003": 2
+      },
+      "paid": -7225740
+    },
+    {
+      "customer": 2,
+      "placed": -7055100,
+      "updated": -7053600,
+      "status": "completed",
+      "phone": "09 ••• •• 595",
+      "address": "Flat 2A, Shwe Gu Court, Myo Thit Garden Lane, Chanayethazan Township, Mandalay, Myanmar",
+      "notes": "Please check the delivery slot with me the day before.",
+      "items": {
+        "FM-CAT-CHR-004": 2,
+        "FM-CAT-WRD-004": 2
+      },
+      "paid": -7053000
+    },
+    {
+      "customer": 1,
+      "placed": -6969240,
+      "updated": -6967740,
+      "status": "completed",
+      "phone": "09 ••• •• 888",
+      "address": "No. 28, Mya Nadi Lane, ground floor, Tamwe Township, Yangon, Myanmar",
+      "notes": "Please keep the finish covered until handover.",
+      "items": {
+        "FM-CAT-WRD-001": 2,
+        "FM-CAT-DSK-006": 1
+      },
+      "paid": -6967140
+    },
+    {
+      "customer": 3,
+      "placed": -6796200,
+      "updated": -6794700,
+      "status": "completed",
+      "phone": "09 ••• •• 313",
+      "address": "Room 5, Ingyin House, Pinlon Court Lane, Sanchaung Township, Yangon, Myanmar",
+      "notes": "Please ring the bell at the main gate.",
+      "items": {
+        "FM-CAT-CHR-005": 1,
+        "FM-CAT-TBL-006": 1
+      }
+    },
+    {
+      "customer": 2,
+      "placed": -6709380,
+      "updated": -6707880,
+      "status": "completed",
+      "phone": "09 ••• •• 595",
+      "address": "Flat 2A, Shwe Gu Court, Myo Thit Garden Lane, Chanayethazan Township, Mandalay, Myanmar",
+      "notes": "Please check the delivery slot with me the day before.",
+      "items": {
+        "FM-CAT-TBL-007": 1,
+        "FM-CAT-TBL-006": 1
+      },
+      "paid": -6707280
+    },
+    {
+      "customer": 4,
+      "placed": -6536820,
+      "updated": -6535320,
+      "status": "completed",
+      "phone": "09 ••• •• 444",
+      "address": "No. 18A, Ngwe Nadi Lane, rear entrance, Bahan Township, Yangon, Myanmar",
+      "notes": "I can meet the driver at the front gate.",
+      "items": {
+        "FM-CAT-CHR-001": 1,
+        "FM-CAT-WRD-002": 2,
+        "FM-CAT-WRD-001": 2
+      },
+      "paid": -6534720
+    },
+    {
+      "customer": 2,
+      "placed": -6450360,
+      "updated": -6448860,
+      "status": "completed",
+      "phone": "09 ••• •• 595",
+      "address": "Flat 2A, Shwe Gu Court, Myo Thit Garden Lane, Chanayethazan Township, Mandalay, Myanmar",
+      "notes": "The building has a lift.",
+      "items": {
+        "FM-CAT-CHR-007": 2
+      },
+      "paid": -6448260
+    },
+    {
+      "customer": 5,
+      "placed": -6364320,
+      "updated": -6362820,
+      "status": "completed",
+      "phone": "09 ••• •• 914",
+      "address": "Apartment 4C, Sein Pan Court, Tharaphi Garden Lane, Kamayut Township, Yangon, Myanmar",
+      "notes": null,
+      "items": {
+        "FM-CAT-CHR-005": 1
+      },
+      "paid": -6362220,
+      "refund": {
+        "paid_out": -6361620,
+        "reason": "The package arrived with damaged fittings."
+      }
+    },
+    {
+      "customer": 3,
+      "placed": -6191100,
+      "updated": -6189600,
+      "status": "completed",
+      "phone": "09 ••• •• 313",
+      "address": "Room 5, Ingyin House, Pinlon Court Lane, Sanchaung Township, Yangon, Myanmar",
+      "notes": "Please arrange a morning slot on a weekday.",
+      "items": {
+        "FM-CAT-CHR-001": 1
+      },
+      "paid": -6189000
+    },
+    {
+      "customer": 6,
+      "placed": -6105300,
+      "updated": -6103800,
+      "status": "cancelled",
+      "phone": "09 ••• •• 213",
+      "address": "No. 62, Mya Thein Lane, ground floor, Thingangyun Township, Yangon, Myanmar",
+      "notes": "The building has a lift.",
+      "items": {
+        "FM-CAT-CHR-006": 1
+      }
+    },
+    {
+      "customer": 3,
+      "placed": -5932500,
+      "updated": -5931000,
+      "status": "completed",
+      "phone": "09 ••• •• 313",
+      "address": "Room 5, Ingyin House, Pinlon Court Lane, Sanchaung Township, Yangon, Myanmar",
+      "notes": "Please check the delivery slot with me the day before.",
+      "items": {
+        "FM-CAT-TBL-006": 1,
+        "FM-CAT-CHR-001": 2
+      }
+    },
+    {
+      "customer": 7,
+      "placed": -5845560,
+      "updated": -5844060,
+      "status": "completed",
+      "phone": "09 ••• •• 162",
+      "address": "No. 39B, Nadi Mon Lane, side gate, Aungmyaythazan Township, Mandalay, Myanmar",
+      "notes": "Please call before delivery.",
+      "items": {
+        "FM-CAT-TBL-003": 2,
+        "FM-CAT-DSK-005": 2
+      },
+      "paid": -5843460
+    },
+    {
+      "customer": 4,
+      "placed": -5672820,
+      "updated": -5671320,
+      "status": "completed",
+      "phone": "09 ••• •• 444",
+      "address": "No. 18A, Ngwe Nadi Lane, rear entrance, Bahan Township, Yangon, Myanmar",
+      "notes": "ပစ္စည်းမပို့ခင် ဖုန်းဆက်ပေးပါ။",
+      "items": {
+        "FM-CAT-DSK-006": 2,
+        "FM-CAT-DSK-003": 1
+      },
+      "paid": -5670720
+    },
+    {
+      "customer": 8,
+      "placed": -5586840,
+      "updated": -5585340,
+      "status": "completed",
+      "phone": "09 ••• •• 169",
+      "address": "Flat 1D, Ngu Wah Court, Yadanar Garden Lane, South Okkalapa Township, Yangon, Myanmar",
+      "notes": "Please hand over the parcels at the lobby.",
+      "items": {
+        "FM-CAT-DSK-001": 1,
+        "FM-CAT-SOF-007": 1
+      },
+      "paid": -5584740
+    },
+    {
+      "customer": 4,
+      "placed": -5414100,
+      "updated": -5412600,
+      "status": "completed",
+      "phone": "09 ••• •• 444",
+      "address": "No. 18A, Ngwe Nadi Lane, rear entrance, Bahan Township, Yangon, Myanmar",
+      "notes": "After 4 pm is best.",
+      "items": {
+        "FM-CAT-TBL-007": 1,
+        "FM-CAT-SOF-005": 1
+      },
+      "paid": -5412000
+    },
+    {
+      "customer": 9,
+      "placed": -5327640,
+      "updated": -5326140,
+      "status": "completed",
+      "phone": "09 ••• •• 666",
+      "address": "No. 43, Shwe Kyar Lane, blue gate, Insein Township, Yangon, Myanmar",
+      "notes": "အဆောက်အအုံရှေ့မှာ လာတွေ့ပါမယ်။",
+      "items": {
+        "FM-CAT-DSK-004": 3,
+        "FM-CAT-WRD-002": 3,
+        "FM-CAT-TBL-004": 3
+      },
+      "paid": -5325540
+    },
+    {
+      "customer": 5,
+      "placed": -5154360,
+      "updated": -5152860,
+      "status": "completed",
+      "phone": "09 ••• •• 914",
+      "address": "Apartment 4C, Sein Pan Court, Tharaphi Garden Lane, Kamayut Township, Yangon, Myanmar",
+      "notes": "Please bring the assembly instructions.",
+      "items": {
+        "FM-CAT-SOF-004": 2
+      },
+      "paid": -5152260,
+      "refund": {
+        "paid_out": -5151660,
+        "reason": "The delivered shade did not match the order."
+      }
+    },
+    {
+      "customer": 10,
+      "placed": -5068440,
+      "updated": -5066940,
+      "status": "completed",
+      "phone": "09 ••• •• 390",
+      "address": "House 17B, Thiri Nadi Housing, Sein Taung Lane, Zabuthiri Township, Nay Pyi Taw, Myanmar",
+      "notes": "Please leave enough time for the building lift.",
+      "items": {
+        "FM-CAT-CHR-004": 2
+      }
+    },
+    {
+      "customer": 5,
+      "placed": -4981500,
+      "updated": -4980000,
+      "status": "completed",
+      "phone": "09 ••• •• 914",
+      "address": "Apartment 4C, Sein Pan Court, Tharaphi Garden Lane, Kamayut Township, Yangon, Myanmar",
+      "notes": "နေ့လယ်ပိုင်း ပို့ပေးလို့ရရင် အဆင်ပြေပါတယ်။",
+      "items": {
+        "FM-CAT-WRD-001": 1
+      },
+      "paid": -4979400
+    },
+    {
+      "customer": 11,
+      "placed": -4809300,
+      "updated": -4807800,
+      "status": "cancelled",
+      "phone": "09 ••• •• 856",
+      "address": "Apartment 2C, Sabei Court, Zabu Garden Lane, Tamwe Township, Yangon, Myanmar",
+      "notes": "The building has a lift.",
+      "items": {
+        "FM-CAT-TBL-005": 1
+      }
+    },
+    {
+      "customer": 6,
+      "placed": -4722720,
+      "updated": -4721220,
+      "status": "completed",
+      "phone": "09 ••• •• 213",
+      "address": "No. 62, Mya Thein Lane, ground floor, Thingangyun Township, Yangon, Myanmar",
+      "notes": "Please leave enough time for the building lift.",
+      "items": {
+        "FM-CAT-SOF-001": 1,
+        "FM-CAT-CHR-002": 2
+      },
+      "paid": -4720620
+    },
+    {
+      "customer": 12,
+      "placed": -4549740,
+      "updated": -4548240,
+      "status": "completed",
+      "phone": "09 ••• •• 116",
+      "address": "No. 59, Yuzana Court Lane, third floor, Hlaing Township, Yangon, Myanmar",
+      "notes": null,
+      "items": {
+        "FM-CAT-TBL-004": 2,
+        "FM-CAT-SOF-006": 2
+      },
+      "paid": -4547640
+    },
+    {
+      "customer": 6,
+      "placed": -4463700,
+      "updated": -4462200,
+      "status": "completed",
+      "phone": "09 ••• •• 213",
+      "address": "No. 62, Mya Thein Lane, ground floor, Thingangyun Township, Yangon, Myanmar",
+      "notes": null,
+      "items": {
+        "FM-CAT-DSK-002": 2,
+        "FM-CAT-SOF-005": 1
+      },
+      "paid": -4461600
+    },
+    {
+      "customer": 13,
+      "placed": -4290300,
+      "updated": -4288800,
+      "status": "completed",
+      "phone": "09 ••• •• 006",
+      "address": "House 24, Pan Thit Lane, Than Lwin Court, Chanmyathazi Township, Mandalay, Myanmar",
+      "notes": null,
+      "items": {
+        "FM-CAT-DSK-003": 1,
+        "FM-CAT-WRD-001": 1
+      },
+      "paid": -4288200
+    },
+    {
+      "customer": 7,
+      "placed": -4203720,
+      "updated": -4202220,
+      "status": "completed",
+      "phone": "09 ••• •• 162",
+      "address": "No. 39B, Nadi Mon Lane, side gate, Aungmyaythazan Township, Mandalay, Myanmar",
+      "notes": "နေ့လယ်ပိုင်း ပို့ပေးလို့ရရင် အဆင်ပြေပါတယ်။",
+      "items": {
+        "FM-CAT-CHR-001": 1,
+        "FM-CAT-TBL-005": 1
+      }
+    },
+    {
+      "customer": 14,
+      "placed": -4031460,
+      "updated": -4029960,
+      "status": "completed",
+      "phone": "09 ••• •• 077",
+      "address": "Flat 3A, Aye Chan Court, Ngu Wah Garden Lane, Bahan Township, Yangon, Myanmar",
+      "notes": "After 4 pm is best.",
+      "items": {
+        "FM-CAT-DSK-003": 1,
+        "FM-CAT-DSK-005": 2,
+        "FM-CAT-WRD-004": 2
+      },
+      "paid": -4029360,
+      "refund": {
+        "paid_out": -4028760,
+        "reason": "The customer returned the unopened order after measuring the room."
+      }
+    },
+    {
+      "customer": 7,
+      "placed": -3945180,
+      "updated": -3943680,
+      "status": "completed",
+      "phone": "09 ••• •• 162",
+      "address": "No. 39B, Nadi Mon Lane, side gate, Aungmyaythazan Township, Mandalay, Myanmar",
+      "notes": "I can meet the driver at the front gate.",
+      "items": {
+        "FM-CAT-SOF-001": 2
+      },
+      "paid": -3943080
+    },
+    {
+      "customer": 9,
+      "placed": -3858480,
+      "updated": -3856980,
+      "status": "completed",
+      "phone": "09 ••• •• 666",
+      "address": "No. 43, Shwe Kyar Lane, blue gate, Insein Township, Yangon, Myanmar",
+      "notes": "Saturday morning works for me.",
+      "items": {
+        "FM-CAT-CHR-006": 2
+      },
+      "paid": -3856380
+    },
+    {
+      "customer": 15,
+      "placed": -3685320,
+      "updated": -3683820,
+      "status": "completed",
+      "phone": "09 ••• •• 237",
+      "address": "No. 12B, Yay Sin Lane, second floor, Sanchaung Township, Yangon, Myanmar",
+      "notes": null,
+      "items": {
+        "FM-CAT-TBL-004": 1
+      },
+      "paid": -3683220
+    },
+    {
+      "customer": 9,
+      "placed": -3599220,
+      "updated": -3597720,
+      "status": "cancelled",
+      "phone": "09 ••• •• 666",
+      "address": "No. 43, Shwe Kyar Lane, blue gate, Insein Township, Yangon, Myanmar",
+      "notes": null,
+      "items": {
+        "FM-CAT-TBL-005": 1
+      }
+    },
+    {
+      "customer": 16,
+      "placed": -3426120,
+      "updated": -3424620,
+      "status": "completed",
+      "phone": "09 ••• •• 424",
+      "address": "Room 6, Mya Ngu Court, Padauk View Lane, Chanayethazan Township, Mandalay, Myanmar",
+      "notes": "Please keep the packaging on until it is upstairs.",
+      "items": {
+        "FM-CAT-DSK-003": 1,
+        "FM-CAT-CHR-006": 2
+      },
+      "paid": -3424020
+    },
+    {
+      "customer": 8,
+      "placed": -3340260,
+      "updated": -3338760,
+      "status": "completed",
+      "phone": "09 ••• •• 169",
+      "address": "Flat 1D, Ngu Wah Court, Yadanar Garden Lane, South Okkalapa Township, Yangon, Myanmar",
+      "notes": "Afternoon delivery is easier for me.",
+      "items": {
+        "FM-CAT-CHR-001": 2,
+        "FM-CAT-CHR-007": 2
+      }
+    },
+    {
+      "customer": 17,
+      "placed": -3167400,
+      "updated": -3165900,
+      "status": "completed",
+      "phone": "09 ••• •• 530",
+      "address": "No. 81, Ingyin Garden Lane, side entrance, Thingangyun Township, Yangon, Myanmar",
+      "notes": "Please bring a trolley if available.",
+      "items": {
+        "FM-CAT-CHR-002": 2,
+        "FM-CAT-DSK-001": 1
+      },
+      "paid": -3165300
+    },
+    {
+      "customer": 8,
+      "placed": -3081000,
+      "updated": -3079500,
+      "status": "completed",
+      "phone": "09 ••• •• 169",
+      "address": "Flat 1D, Ngu Wah Court, Yadanar Garden Lane, South Okkalapa Township, Yangon, Myanmar",
+      "notes": "Afternoon delivery is easier for me.",
+      "items": {
+        "FM-CAT-DSK-001": 1,
+        "FM-CAT-WRD-006": 1
+      },
+      "paid": -3078900
+    },
+    {
+      "customer": 18,
+      "placed": -2908380,
+      "updated": -2906880,
+      "status": "completed",
+      "phone": "09 ••• •• 030",
+      "address": "Apartment 4B, Shwe Wah Court, Mya Sein Lane, South Okkalapa Township, Yangon, Myanmar",
+      "notes": "Please avoid the school pickup hour.",
+      "items": {
+        "FM-CAT-DSK-007": 3,
+        "FM-CAT-WRD-005": 3
+      },
+      "paid": -2906280,
+      "refund": {
+        "paid_out": -2905680,
+        "reason": "The furniture arrived with a crack in the frame."
+      }
+    },
+    {
+      "customer": 7,
+      "placed": -2821620,
+      "updated": -2820120,
+      "status": "completed",
+      "phone": "09 ••• •• 162",
+      "address": "No. 39B, Nadi Mon Lane, side gate, Aungmyaythazan Township, Mandalay, Myanmar",
+      "notes": "The building has a lift.",
+      "items": {
+        "FM-CAT-SOF-007": 1,
+        "FM-CAT-WRD-004": 2,
+        "FM-CAT-CHR-007": 2
+      },
+      "paid": -2819520
+    },
+    {
+      "customer": 19,
+      "placed": -2562360,
+      "updated": -2560860,
+      "status": "completed",
+      "phone": "09 ••• •• 624",
+      "address": "No. 32C, Zizawar Garden Lane, upper floor, Kamayut Township, Yangon, Myanmar",
+      "notes": "နေ့လယ်ပိုင်း ပို့ပေးလို့ရရင် အဆင်ပြေပါတယ်။",
+      "items": {
+        "FM-CAT-TBL-001": 2
+      },
+      "paid": -2560260
+    },
+    {
+      "customer": 7,
+      "placed": -2558520,
+      "updated": -2557020,
+      "status": "completed",
+      "phone": "09 ••• •• 162",
+      "address": "No. 39B, Nadi Mon Lane, side gate, Aungmyaythazan Township, Mandalay, Myanmar",
+      "notes": "Please check the delivery slot with me the day before.",
+      "items": {
+        "FM-CAT-SOF-001": 2
+      },
+      "paid": -2556420
+    },
+    {
+      "customer": 4,
+      "placed": -2555460,
+      "updated": -2553960,
+      "status": "completed",
+      "phone": "09 ••• •• 444",
+      "address": "No. 18A, Ngwe Nadi Lane, rear entrance, Bahan Township, Yangon, Myanmar",
+      "notes": null,
+      "items": {
+        "FM-CAT-CHR-006": 1
+      }
+    },
+    {
+      "customer": 20,
+      "placed": -2475900,
+      "updated": -2474400,
+      "status": "cancelled",
+      "phone": "09 ••• •• 420",
+      "address": "House 16, Sein Pan Lane, Moe Thida Court, Aungmyaythazan Township, Mandalay, Myanmar",
+      "notes": "Call when the driver is close.",
+      "items": {
+        "FM-CAT-SOF-004": 1
+      }
+    },
+    {
+      "customer": 3,
+      "placed": -2472840,
+      "updated": -2471340,
+      "status": "completed",
+      "phone": "09 ••• •• 313",
+      "address": "Room 5, Ingyin House, Pinlon Court Lane, Sanchaung Township, Yangon, Myanmar",
+      "notes": "A morning delivery would be best.",
+      "items": {
+        "FM-CAT-TBL-004": 1,
+        "FM-CAT-TBL-005": 2
+      },
+      "paid": -2470740
+    },
+    {
+      "customer": 20,
+      "placed": -2303220,
+      "updated": -2301720,
+      "status": "completed",
+      "phone": "09 ••• •• 420",
+      "address": "House 16, Sein Pan Lane, Moe Thida Court, Aungmyaythazan Township, Mandalay, Myanmar",
+      "notes": "Please keep loose fittings in a separate bag.",
+      "items": {
+        "FM-CAT-CHR-001": 2,
+        "FM-CAT-SOF-001": 2
+      },
+      "paid": -2301120
+    },
+    {
+      "customer": 16,
+      "placed": -2300160,
+      "updated": -2298660,
+      "status": "completed",
+      "phone": "09 ••• •• 424",
+      "address": "Room 6, Mya Ngu Court, Padauk View Lane, Chanayethazan Township, Mandalay, Myanmar",
+      "notes": "Call first if the delivery time changes.",
+      "items": {
+        "FM-CAT-WRD-001": 1,
+        "FM-CAT-TBL-001": 1
+      },
+      "paid": -2298060
+    },
+    {
+      "customer": 12,
+      "placed": -2296500,
+      "updated": -2295000,
+      "status": "completed",
+      "phone": "09 ••• •• 116",
+      "address": "No. 59, Yuzana Court Lane, third floor, Hlaing Township, Yangon, Myanmar",
+      "notes": "Saturday morning works for me.",
+      "items": {
+        "FM-CAT-WRD-005": 1,
+        "FM-CAT-TBL-004": 1
+      },
+      "paid": -2294400,
+      "refund": {
+        "paid_out": -2293800,
+        "reason": "The delivery was returned because the pieces would not fit through the doorway."
+      }
+    },
+    {
+      "customer": 21,
+      "placed": -2216880,
+      "updated": -2215380,
+      "status": "completed",
+      "phone": "09 ••• •• 174",
+      "address": "No. 9C, Khayae Court Housing, Thazin Lake Lane, Zabuthiri Township, Nay Pyi Taw, Myanmar",
+      "notes": "Please leave enough time for the building lift.",
+      "items": {
+        "FM-CAT-TBL-001": 1,
+        "FM-CAT-TBL-002": 1
+      },
+      "paid": -2214780
+    },
+    {
+      "customer": 9,
+      "placed": -2213280,
+      "updated": -2211780,
+      "status": "completed",
+      "phone": "09 ••• •• 666",
+      "address": "No. 43, Shwe Kyar Lane, blue gate, Insein Township, Yangon, Myanmar",
+      "notes": null,
+      "items": {
+        "FM-CAT-CHR-007": 1,
+        "FM-CAT-DSK-001": 2,
+        "FM-CAT-CHR-002": 2
+      }
+    },
+    {
+      "customer": 4,
+      "placed": -2043720,
+      "updated": -2042220,
+      "status": "completed",
+      "phone": "09 ••• •• 444",
+      "address": "No. 18A, Ngwe Nadi Lane, rear entrance, Bahan Township, Yangon, Myanmar",
+      "notes": "Please keep the finish covered until handover.",
+      "items": {
+        "FM-CAT-DSK-005": 2
+      },
+      "paid": -2041620
+    },
+    {
+      "customer": 21,
+      "placed": -2040960,
+      "updated": -2039460,
+      "status": "completed",
+      "phone": "09 ••• •• 174",
+      "address": "No. 9C, Khayae Court Housing, Thazin Lake Lane, Zabuthiri Township, Nay Pyi Taw, Myanmar",
+      "notes": "Afternoon delivery is easier for me.",
+      "items": {
+        "FM-CAT-DSK-005": 2
+      },
+      "paid": -2038860
+    },
+    {
+      "customer": 22,
+      "placed": -1871640,
+      "updated": -1870140,
+      "status": "completed",
+      "phone": "09 ••• •• 255",
+      "address": "No. 54, Mya Thazin Lane, second gate, Insein Township, Yangon, Myanmar",
+      "notes": "Afternoon delivery is easier for me.",
+      "items": {
+        "FM-CAT-DSK-001": 1
+      },
+      "paid": -1869540
+    },
+    {
+      "customer": 17,
+      "placed": -1867800,
+      "updated": -1866300,
+      "status": "cancelled",
+      "phone": "09 ••• •• 530",
+      "address": "No. 81, Ingyin Garden Lane, side entrance, Thingangyun Township, Yangon, Myanmar",
+      "notes": "Please keep the finish covered until handover.",
+      "items": {
+        "FM-CAT-WRD-005": 1
+      }
+    },
+    {
+      "customer": 11,
+      "placed": -1863780,
+      "updated": -1862280,
+      "status": "completed",
+      "phone": "09 ••• •• 856",
+      "address": "Apartment 2C, Sabei Court, Zabu Garden Lane, Tamwe Township, Yangon, Myanmar",
+      "notes": "ပစ္စည်းမပို့ခင် ဖုန်းဆက်ပေးပါ။",
+      "items": {
+        "FM-CAT-TBL-001": 1,
+        "FM-CAT-WRD-005": 2
+      },
+      "paid": -1861680
+    },
+    {
+      "customer": 23,
+      "placed": -1698900,
+      "updated": -1697400,
+      "status": "completed",
+      "phone": "09 ••• •• 955",
+      "address": "Room 7, Thiri Mon House, Ngwe Kyar Garden Lane, Hlaing Township, Yangon, Myanmar",
+      "notes": "Saturday morning works for me.",
+      "items": {
+        "FM-CAT-CHR-002": 2,
+        "FM-CAT-TBL-004": 2
+      },
+      "paid": -1696800
+    },
+    {
+      "customer": 6,
+      "placed": -1695240,
+      "updated": -1693740,
+      "status": "completed",
+      "phone": "09 ••• •• 213",
+      "address": "No. 62, Mya Thein Lane, ground floor, Thingangyun Township, Yangon, Myanmar",
+      "notes": "Afternoon delivery is easier for me.",
+      "items": {
+        "FM-CAT-SOF-004": 2,
+        "FM-CAT-CHR-001": 1
+      }
+    },
+    {
+      "customer": 23,
+      "placed": -1612380,
+      "updated": -1610880,
+      "status": "completed",
+      "phone": "09 ••• •• 955",
+      "address": "Room 7, Thiri Mon House, Ngwe Kyar Garden Lane, Hlaing Township, Yangon, Myanmar",
+      "notes": "Please keep loose fittings in a separate bag.",
+      "items": {
+        "FM-CAT-CHR-002": 3,
+        "FM-CAT-CHR-006": 3
+      },
+      "paid": -1610280
+    },
+    {
+      "customer": 16,
+      "placed": -1608840,
+      "updated": -1607340,
+      "status": "completed",
+      "phone": "09 ••• •• 424",
+      "address": "Room 6, Mya Ngu Court, Padauk View Lane, Chanayethazan Township, Mandalay, Myanmar",
+      "notes": null,
+      "items": {
+        "FM-CAT-DSK-005": 1,
+        "FM-CAT-SOF-005": 1
+      },
+      "paid": -1606740
+    },
+    {
+      "customer": 9,
+      "placed": -1604760,
+      "updated": -1603260,
+      "status": "completed",
+      "phone": "09 ••• •• 666",
+      "address": "No. 43, Shwe Kyar Lane, blue gate, Insein Township, Yangon, Myanmar",
+      "notes": "Please check the delivery slot with me the day before.",
+      "items": {
+        "FM-CAT-WRD-002": 1,
+        "FM-CAT-TBL-003": 2,
+        "FM-CAT-DSK-002": 2
+      },
+      "paid": -1602660
+    },
+    {
+      "customer": 24,
+      "placed": -1439700,
+      "updated": -1438200,
+      "status": "completed",
+      "phone": "09 ••• •• 728",
+      "address": "Flat 2E, Nadi Thit Court, Ingyin View Lane, Tamwe Township, Yangon, Myanmar",
+      "notes": "Call first if the delivery time changes.",
+      "items": {
+        "FM-CAT-SOF-001": 1
+      },
+      "paid": -1437600
+    },
+    {
+      "customer": 2,
+      "placed": -1436160,
+      "updated": -1434660,
+      "status": "completed",
+      "phone": "09 ••• •• 595",
+      "address": "Flat 2A, Shwe Gu Court, Myo Thit Garden Lane, Chanayethazan Township, Mandalay, Myanmar",
+      "notes": "Please keep loose fittings in a separate bag.",
+      "items": {
+        "FM-CAT-TBL-004": 2
+      },
+      "paid": -1434060
+    },
+    {
+      "customer": 19,
+      "placed": -1352700,
+      "updated": -1351200,
+      "status": "completed",
+      "phone": "09 ••• •• 624",
+      "address": "No. 32C, Zizawar Garden Lane, upper floor, Kamayut Township, Yangon, Myanmar",
+      "notes": "နေ့လယ်ပိုင်း ပို့ပေးလို့ရရင် အဆင်ပြေပါတယ်။",
+      "items": {
+        "FM-CAT-DSK-007": 1
+      },
+      "paid": -1350600
+    },
+    {
+      "customer": 11,
+      "placed": -1349100,
+      "updated": -1347600,
+      "status": "cancelled",
+      "phone": "09 ••• •• 856",
+      "address": "Apartment 2C, Sabei Court, Zabu Garden Lane, Tamwe Township, Yangon, Myanmar",
+      "notes": "မနက်ပိုင်း အိမ်မှာရှိပါတယ်။",
+      "items": {
+        "FM-CAT-TBL-004": 1
+      }
+    },
+    {
+      "customer": 4,
+      "placed": -1179780,
+      "updated": -1178280,
+      "status": "completed",
+      "phone": "09 ••• •• 444",
+      "address": "No. 18A, Ngwe Nadi Lane, rear entrance, Bahan Township, Yangon, Myanmar",
+      "notes": "Please keep the packaging on until it is upstairs.",
+      "items": {
+        "FM-CAT-WRD-007": 1,
+        "FM-CAT-TBL-002": 2
+      },
+      "paid": -1177680
+    },
+    {
+      "customer": 21,
+      "placed": -1176600,
+      "updated": -1175100,
+      "status": "completed",
+      "phone": "09 ••• •• 174",
+      "address": "No. 9C, Khayae Court Housing, Thazin Lake Lane, Zabuthiri Township, Nay Pyi Taw, Myanmar",
+      "notes": null,
+      "items": {
+        "FM-CAT-CHR-001": 2,
+        "FM-CAT-WRD-005": 2
+      },
+      "paid": -1174500,
+      "refund": {
+        "paid_out": -1173900,
+        "reason": "The customer returned the order after finding a fault during assembly."
+      }
+    },
+    {
+      "customer": 13,
+      "placed": -1173240,
+      "updated": -1171740,
+      "status": "completed",
+      "phone": "09 ••• •• 006",
+      "address": "House 24, Pan Thit Lane, Than Lwin Court, Chanmyathazi Township, Mandalay, Myanmar",
+      "notes": "နေ့လယ်ပိုင်း ပို့ပေးလို့ရရင် အဆင်ပြေပါတယ်။",
+      "items": {
+        "FM-CAT-SOF-006": 2,
+        "FM-CAT-TBL-007": 1
+      },
+      "paid": -1171140
+    },
+    {
+      "customer": 5,
+      "placed": -1007460,
+      "updated": -1005960,
+      "status": "completed",
+      "phone": "09 ••• •• 914",
+      "address": "Apartment 4C, Sein Pan Court, Tharaphi Garden Lane, Kamayut Township, Yangon, Myanmar",
+      "notes": "The building has a lift.",
+      "items": {
+        "FM-CAT-DSK-001": 1,
+        "FM-CAT-SOF-002": 1
+      },
+      "paid": -1005360
+    },
+    {
+      "customer": 23,
+      "placed": -1004040,
+      "updated": -1002540,
+      "status": "completed",
+      "phone": "09 ••• •• 955",
+      "address": "Room 7, Thiri Mon House, Ngwe Kyar Garden Lane, Hlaing Township, Yangon, Myanmar",
+      "notes": "အဆောက်အအုံရှေ့မှာ လာတွေ့ပါမယ်။",
+      "items": {
+        "FM-CAT-TBL-002": 1,
+        "FM-CAT-CHR-004": 1
+      },
+      "paid": -1001940
+    },
+    {
+      "customer": 15,
+      "placed": -920880,
+      "updated": -919380,
+      "status": "completed",
+      "phone": "09 ••• •• 237",
+      "address": "No. 12B, Yay Sin Lane, second floor, Sanchaung Township, Yangon, Myanmar",
+      "notes": "A morning delivery would be best.",
+      "items": {
+        "FM-CAT-TBL-007": 1,
+        "FM-CAT-SOF-007": 2,
+        "FM-CAT-DSK-003": 2
+      },
+      "paid": -918780
+    },
+    {
+      "customer": 7,
+      "placed": -916980,
+      "updated": -916980,
+      "status": "pending",
+      "phone": "09 ••• •• 162",
+      "address": "No. 39B, Nadi Mon Lane, side gate, Aungmyaythazan Township, Mandalay, Myanmar",
+      "notes": "ပစ္စည်းမပို့ခင် ဖုန်းဆက်ပေးပါ။",
+      "items": {
+        "FM-CAT-DSK-007": 2
+      }
+    },
+    {
+      "customer": 24,
+      "placed": -913980,
+      "updated": -913980,
+      "status": "pending",
+      "phone": "09 ••• •• 728",
+      "address": "Flat 2E, Nadi Thit Court, Ingyin View Lane, Tamwe Township, Yangon, Myanmar",
+      "notes": "Please arrange a morning slot on a weekday.",
+      "items": {
+        "FM-CAT-TBL-007": 2
+      }
+    },
+    {
+      "customer": 17,
+      "placed": -748380,
+      "updated": -746880,
+      "status": "processing",
+      "phone": "09 ••• •• 530",
+      "address": "No. 81, Ingyin Garden Lane, side entrance, Thingangyun Township, Yangon, Myanmar",
+      "notes": "ပစ္စည်းမပို့ခင် ဖုန်းဆက်ပေးပါ။",
+      "items": {
+        "FM-CAT-TBL-006": 1
+      },
+      "paid": -746280
+    },
+    {
+      "customer": 9,
+      "placed": -744120,
+      "updated": -742620,
+      "status": "cancelled",
+      "phone": "09 ••• •• 666",
+      "address": "No. 43, Shwe Kyar Lane, blue gate, Insein Township, Yangon, Myanmar",
+      "notes": "Please keep loose fittings in a separate bag.",
+      "items": {
+        "FM-CAT-TBL-007": 1
+      }
+    },
+    {
+      "customer": 1,
+      "placed": -661440,
+      "updated": -659940,
+      "status": "processing",
+      "phone": "09 ••• •• 888",
+      "address": "No. 28, Mya Nadi Lane, ground floor, Tamwe Township, Yangon, Myanmar",
+      "notes": "After 4 pm is best.",
+      "items": {
+        "FM-CAT-SOF-006": 1,
+        "FM-CAT-CHR-001": 2
+      },
+      "paid": -659340
+    },
+    {
+      "customer": 18,
+      "placed": -658140,
+      "updated": -658140,
+      "status": "pending",
+      "phone": "09 ••• •• 030",
+      "address": "Apartment 4B, Shwe Wah Court, Mya Sein Lane, South Okkalapa Township, Yangon, Myanmar",
+      "notes": "Please use the side entrance.",
+      "items": {
+        "FM-CAT-WRD-007": 2,
+        "FM-CAT-TBL-003": 2
+      }
+    },
+    {
+      "customer": 11,
+      "placed": -488760,
+      "updated": -488760,
+      "status": "pending",
+      "phone": "09 ••• •• 856",
+      "address": "Apartment 2C, Sabei Court, Zabu Garden Lane, Tamwe Township, Yangon, Myanmar",
+      "notes": null,
+      "items": {
+        "FM-CAT-DSK-001": 3,
+        "FM-CAT-CHR-004": 3
+      }
+    },
+    {
+      "customer": 3,
+      "placed": -485580,
+      "updated": -484080,
+      "status": "processing",
+      "phone": "09 ••• •• 313",
+      "address": "Room 5, Ingyin House, Pinlon Court Lane, Sanchaung Township, Yangon, Myanmar",
+      "notes": "Please keep the finish covered until handover.",
+      "items": {
+        "FM-CAT-SOF-004": 1,
+        "FM-CAT-SOF-007": 1
+      }
+    },
+    {
+      "customer": 20,
+      "placed": -481560,
+      "updated": -480060,
+      "status": "completed",
+      "phone": "09 ••• •• 420",
+      "address": "House 16, Sein Pan Lane, Moe Thida Court, Aungmyaythazan Township, Mandalay, Myanmar",
+      "notes": "Please keep the finish covered until handover.",
+      "items": {
+        "FM-CAT-CHR-004": 1,
+        "FM-CAT-WRD-002": 1
+      },
+      "paid": -479460
+    },
+    {
+      "customer": 12,
+      "placed": -477780,
+      "updated": -476280,
+      "status": "processing",
+      "phone": "09 ••• •• 116",
+      "address": "No. 59, Yuzana Court Lane, third floor, Hlaing Township, Yangon, Myanmar",
+      "notes": "Afternoon delivery is easier for me.",
+      "items": {
+        "FM-CAT-CHR-002": 1,
+        "FM-CAT-TBL-002": 2,
+        "FM-CAT-TBL-003": 2
+      }
+    },
+    {
+      "customer": 5,
+      "placed": -474420,
+      "updated": -474420,
+      "status": "pending",
+      "phone": "09 ••• •• 914",
+      "address": "Apartment 4C, Sein Pan Court, Tharaphi Garden Lane, Kamayut Township, Yangon, Myanmar",
+      "notes": "Please keep the finish covered until handover.",
+      "items": {
+        "FM-CAT-SOF-002": 2
+      }
+    },
+    {
+      "customer": 22,
+      "placed": -402900,
+      "updated": -402900,
+      "status": "pending",
+      "phone": "09 ••• •• 255",
+      "address": "No. 54, Mya Thazin Lane, second gate, Insein Township, Yangon, Myanmar",
+      "notes": "Please bring a trolley if available.",
+      "items": {
+        "FM-CAT-CHR-006": 2
+      }
+    },
+    {
+      "customer": 14,
+      "placed": -398580,
+      "updated": -397080,
+      "status": "processing",
+      "phone": "09 ••• •• 077",
+      "address": "Flat 3A, Aye Chan Court, Ngu Wah Garden Lane, Bahan Township, Yangon, Myanmar",
+      "notes": null,
+      "items": {
+        "FM-CAT-CHR-006": 1
+      },
+      "paid": -396480
+    },
+    {
+      "customer": 6,
+      "placed": -395400,
+      "updated": -393900,
+      "status": "cancelled",
+      "phone": "09 ••• •• 213",
+      "address": "No. 62, Mya Thein Lane, ground floor, Thingangyun Township, Yangon, Myanmar",
+      "notes": "Please avoid the school pickup hour.",
+      "items": {
+        "FM-CAT-DSK-004": 1
+      }
+    },
+    {
+      "customer": 24,
+      "placed": -391920,
+      "updated": -390420,
+      "status": "processing",
+      "phone": "09 ••• •• 728",
+      "address": "Flat 2E, Nadi Thit Court, Ingyin View Lane, Tamwe Township, Yangon, Myanmar",
+      "notes": "Please keep the finish covered until handover.",
+      "items": {
+        "FM-CAT-TBL-006": 1,
+        "FM-CAT-TBL-002": 2
+      },
+      "paid": -389820
+    },
+    {
+      "customer": 16,
+      "placed": -388140,
+      "updated": -388140,
+      "status": "pending",
+      "phone": "09 ••• •• 424",
+      "address": "Room 6, Mya Ngu Court, Padauk View Lane, Chanayethazan Township, Mandalay, Myanmar",
+      "notes": "Please call before delivery.",
+      "items": {
+        "FM-CAT-WRD-007": 2,
+        "FM-CAT-DSK-002": 2
+      }
+    },
+    {
+      "customer": 8,
+      "placed": -316380,
+      "updated": -316380,
+      "status": "pending",
+      "phone": "09 ••• •• 169",
+      "address": "Flat 1D, Ngu Wah Court, Yadanar Garden Lane, South Okkalapa Township, Yangon, Myanmar",
+      "notes": "Please avoid the school pickup hour.",
+      "items": {
+        "FM-CAT-TBL-007": 2,
+        "FM-CAT-DSK-003": 1
+      }
+    },
+    {
+      "customer": 0,
+      "placed": -312600,
+      "updated": -311100,
+      "status": "processing",
+      "phone": "09 ••• •• 594",
+      "address": "Flat 3B, Thazin Court, Padauk Garden Lane, Hlaing Township, Yangon, Myanmar",
+      "notes": "After 4 pm is best.",
+      "items": {
+        "FM-CAT-CHR-001": 1,
+        "FM-CAT-TBL-007": 1
+      }
+    },
+    {
+      "customer": 18,
+      "placed": -309060,
+      "updated": -307560,
+      "status": "completed",
+      "phone": "09 ••• •• 030",
+      "address": "Apartment 4B, Shwe Wah Court, Mya Sein Lane, South Okkalapa Township, Yangon, Myanmar",
+      "notes": "နေ့လယ်ပိုင်း ပို့ပေးလို့ရရင် အဆင်ပြေပါတယ်။",
+      "items": {
+        "FM-CAT-CHR-007": 1,
+        "FM-CAT-TBL-002": 1
+      },
+      "paid": -306960
+    },
+    {
+      "customer": 10,
+      "placed": -305160,
+      "updated": -303660,
+      "status": "processing",
+      "phone": "09 ••• •• 390",
+      "address": "House 17B, Thiri Nadi Housing, Sein Taung Lane, Zabuthiri Township, Nay Pyi Taw, Myanmar",
+      "notes": "မနက်ပိုင်း အိမ်မှာရှိပါတယ်။",
+      "items": {
+        "FM-CAT-WRD-004": 1,
+        "FM-CAT-DSK-003": 2,
+        "FM-CAT-DSK-004": 2
+      }
+    },
+    {
+      "customer": 2,
+      "placed": -301380,
+      "updated": -301380,
+      "status": "pending",
+      "phone": "09 ••• •• 595",
+      "address": "Flat 2A, Shwe Gu Court, Myo Thit Garden Lane, Chanayethazan Township, Mandalay, Myanmar",
+      "notes": "A morning delivery would be best.",
+      "items": {
+        "FM-CAT-SOF-006": 2
+      }
+    },
+    {
+      "customer": 19,
+      "placed": -143160,
+      "updated": -143160,
+      "status": "pending",
+      "phone": "09 ••• •• 624",
+      "address": "No. 32C, Zizawar Garden Lane, upper floor, Kamayut Township, Yangon, Myanmar",
+      "notes": "Please arrange a morning slot on a weekday.",
+      "items": {
+        "FM-CAT-SOF-007": 2
+      }
+    },
+    {
+      "customer": 12,
+      "placed": -139380,
+      "updated": -137880,
+      "status": "processing",
+      "phone": "09 ••• •• 116",
+      "address": "No. 59, Yuzana Court Lane, third floor, Hlaing Township, Yangon, Myanmar",
+      "notes": null,
+      "items": {
+        "FM-CAT-DSK-001": 1
+      },
+      "paid": -137280
+    },
+    {
+      "customer": 4,
+      "placed": -135840,
+      "updated": -134340,
+      "status": "cancelled",
+      "phone": "09 ••• •• 444",
+      "address": "No. 18A, Ngwe Nadi Lane, rear entrance, Bahan Township, Yangon, Myanmar",
+      "notes": "A morning delivery would be best.",
+      "items": {
+        "FM-CAT-WRD-005": 1
+      }
+    },
+    {
+      "customer": 21,
+      "placed": -132960,
+      "updated": -131460,
+      "status": "processing",
+      "phone": "09 ••• •• 174",
+      "address": "No. 9C, Khayae Court Housing, Thazin Lake Lane, Zabuthiri Township, Nay Pyi Taw, Myanmar",
+      "notes": "Afternoon delivery is easier for me.",
+      "items": {
+        "FM-CAT-DSK-003": 1,
+        "FM-CAT-DSK-004": 2
+      },
+      "paid": -130860
+    },
+    {
+      "customer": 13,
+      "placed": -129300,
+      "updated": -129300,
+      "status": "pending",
+      "phone": "09 ••• •• 006",
+      "address": "House 24, Pan Thit Lane, Than Lwin Court, Chanmyathazi Township, Mandalay, Myanmar",
+      "notes": "I can meet the driver at the front gate.",
+      "items": {
+        "FM-CAT-CHR-004": 3,
+        "FM-CAT-CHR-006": 2
+      }
+    },
+    {
+      "customer": 6,
+      "placed": -57360,
+      "updated": -57360,
+      "status": "pending",
+      "phone": "09 ••• •• 213",
+      "address": "No. 62, Mya Thein Lane, ground floor, Thingangyun Township, Yangon, Myanmar",
+      "notes": "ပစ္စည်းမပို့ခင် ဖုန်းဆက်ပေးပါ။",
+      "items": {
+        "FM-CAT-CHR-002": 2,
+        "FM-CAT-DSK-002": 1
+      }
+    },
+    {
+      "customer": 23,
+      "placed": -53760,
+      "updated": -52260,
+      "status": "processing",
+      "phone": "09 ••• •• 955",
+      "address": "Room 7, Thiri Mon House, Ngwe Kyar Garden Lane, Hlaing Township, Yangon, Myanmar",
+      "notes": "Call when the driver is close.",
+      "items": {
+        "FM-CAT-WRD-006": 1,
+        "FM-CAT-DSK-002": 1
+      }
+    },
+    {
+      "customer": 15,
+      "placed": -49500,
+      "updated": -48000,
+      "status": "completed",
+      "phone": "09 ••• •• 237",
+      "address": "No. 12B, Yay Sin Lane, second floor, Sanchaung Township, Yangon, Myanmar",
+      "notes": "Saturday morning works for me.",
+      "items": {
+        "FM-CAT-TBL-001": 1,
+        "FM-CAT-SOF-004": 1
+      }
+    },
+    {
+      "customer": 7,
+      "placed": -45720,
+      "updated": -44220,
+      "status": "processing",
+      "phone": "09 ••• •• 162",
+      "address": "No. 39B, Nadi Mon Lane, side gate, Aungmyaythazan Township, Mandalay, Myanmar",
+      "notes": "Use the entrance beside the stairwell.",
+      "items": {
+        "FM-CAT-DSK-002": 1,
+        "FM-CAT-SOF-004": 2,
+        "FM-CAT-TBL-001": 2
+      }
+    }
+  ],
+  "stock_counts": [
+    {
+      "sku": "FM-CAT-CHR-001",
+      "occurred": -7689420,
+      "delta": 11,
+      "document": "INV",
+      "suffix": "-SHOWROOM",
+      "reason": "Opening quantity entered from the showroom count."
+    },
+    {
+      "sku": "FM-CAT-CHR-002",
+      "occurred": -7689420,
+      "delta": 17,
+      "document": "INV",
+      "suffix": "-STOREROOM",
+      "reason": "Opening balance recorded from the storeroom tally."
+    },
+    {
+      "sku": "FM-CAT-CHR-004",
+      "occurred": -7689420,
+      "delta": 15,
+      "document": "INV",
+      "suffix": "-SHOWROOM",
+      "reason": "Opening quantity verified against the shelf count."
+    },
+    {
+      "sku": "FM-CAT-CHR-005",
+      "occurred": -7689420,
+      "delta": 2,
+      "document": "INV",
+      "suffix": "-STOREROOM",
+      "reason": "Available stock brought forward from the inventory sheet."
+    },
+    {
+      "sku": "FM-CAT-CHR-006",
+      "occurred": -7689420,
+      "delta": 13,
+      "document": "INV",
+      "suffix": "-WAREHOUSE",
+      "reason": "Opening balance entered after counting boxed stock."
+    },
+    {
+      "sku": "FM-CAT-CHR-007",
+      "occurred": -7689420,
+      "delta": 12,
+      "document": "INV",
+      "suffix": "-SHOWROOM",
+      "reason": "Opening quantity entered from the showroom count."
+    },
+    {
+      "sku": "FM-CAT-DSK-001",
+      "occurred": -7689420,
+      "delta": 11,
+      "document": "INV",
+      "suffix": "-STOREROOM",
+      "reason": "Opening balance recorded from the storeroom tally."
+    },
+    {
+      "sku": "FM-CAT-DSK-002",
+      "occurred": -7689420,
+      "delta": 17,
+      "document": "INV",
+      "suffix": "-WAREHOUSE",
+      "reason": "Opening stock recorded from the warehouse count."
+    },
+    {
+      "sku": "FM-CAT-DSK-003",
+      "occurred": -7689420,
+      "delta": 16,
+      "document": "INV",
+      "suffix": "-SHOWROOM",
+      "reason": "Opening quantity verified against the shelf count."
+    },
+    {
+      "sku": "FM-CAT-DSK-004",
+      "occurred": -7689420,
+      "delta": 15,
+      "document": "INV",
+      "suffix": "-STOREROOM",
+      "reason": "Available stock brought forward from the inventory sheet."
+    },
+    {
+      "sku": "FM-CAT-DSK-005",
+      "occurred": -7689420,
+      "delta": 14,
+      "document": "INV",
+      "suffix": "-WAREHOUSE",
+      "reason": "Opening balance entered after counting boxed stock."
+    },
+    {
+      "sku": "FM-CAT-DSK-006",
+      "occurred": -7689420,
+      "delta": 3,
+      "document": "INV",
+      "suffix": "-SHOWROOM",
+      "reason": "Opening quantity entered from the showroom count."
+    },
+    {
+      "sku": "FM-CAT-DSK-007",
+      "occurred": -7689420,
+      "delta": 12,
+      "document": "INV",
+      "suffix": "-STOREROOM",
+      "reason": "Opening balance recorded from the storeroom tally."
+    },
+    {
+      "sku": "FM-CAT-SOF-001",
+      "occurred": -7689420,
+      "delta": 10,
+      "document": "INV",
+      "suffix": "-WAREHOUSE",
+      "reason": "Opening stock recorded from the warehouse count."
+    },
+    {
+      "sku": "FM-CAT-SOF-002",
+      "occurred": -7689420,
+      "delta": 16,
+      "document": "INV",
+      "suffix": "-SHOWROOM",
+      "reason": "Opening quantity verified against the shelf count."
+    },
+    {
+      "sku": "FM-CAT-SOF-004",
+      "occurred": -7689420,
+      "delta": 14,
+      "document": "INV",
+      "suffix": "-WAREHOUSE",
+      "reason": "Opening balance entered after counting boxed stock."
+    },
+    {
+      "sku": "FM-CAT-SOF-005",
+      "occurred": -7689420,
+      "delta": 13,
+      "document": "INV",
+      "suffix": "-SHOWROOM",
+      "reason": "Opening quantity entered from the showroom count."
+    },
+    {
+      "sku": "FM-CAT-SOF-006",
+      "occurred": -7689420,
+      "delta": 12,
+      "document": "INV",
+      "suffix": "-STOREROOM",
+      "reason": "Opening balance recorded from the storeroom tally."
+    },
+    {
+      "sku": "FM-CAT-SOF-007",
+      "occurred": -7689420,
+      "delta": 11,
+      "document": "INV",
+      "suffix": "-WAREHOUSE",
+      "reason": "Opening stock recorded from the warehouse count."
+    },
+    {
+      "sku": "FM-CAT-TBL-001",
+      "occurred": -7689420,
+      "delta": 11,
+      "document": "INV",
+      "suffix": "-SHOWROOM",
+      "reason": "Opening quantity verified against the shelf count."
+    },
+    {
+      "sku": "FM-CAT-TBL-002",
+      "occurred": -7689420,
+      "delta": 17,
+      "document": "INV",
+      "suffix": "-STOREROOM",
+      "reason": "Available stock brought forward from the inventory sheet."
+    },
+    {
+      "sku": "FM-CAT-TBL-003",
+      "occurred": -7689420,
+      "delta": 16,
+      "document": "INV",
+      "suffix": "-WAREHOUSE",
+      "reason": "Opening balance entered after counting boxed stock."
+    },
+    {
+      "sku": "FM-CAT-TBL-004",
+      "occurred": -7689420,
+      "delta": 15,
+      "document": "INV",
+      "suffix": "-SHOWROOM",
+      "reason": "Opening quantity entered from the showroom count."
+    },
+    {
+      "sku": "FM-CAT-TBL-005",
+      "occurred": -7689420,
+      "delta": 3,
+      "document": "INV",
+      "suffix": "-STOREROOM",
+      "reason": "Opening balance recorded from the storeroom tally."
+    },
+    {
+      "sku": "FM-CAT-TBL-006",
+      "occurred": -7689420,
+      "delta": 13,
+      "document": "INV",
+      "suffix": "-WAREHOUSE",
+      "reason": "Opening stock recorded from the warehouse count."
+    },
+    {
+      "sku": "FM-CAT-TBL-007",
+      "occurred": -7689420,
+      "delta": 12,
+      "document": "INV",
+      "suffix": "-SHOWROOM",
+      "reason": "Opening quantity verified against the shelf count."
+    },
+    {
+      "sku": "FM-CAT-WRD-001",
+      "occurred": -7689420,
+      "delta": 10,
+      "document": "INV",
+      "suffix": "-STOREROOM",
+      "reason": "Available stock brought forward from the inventory sheet."
+    },
+    {
+      "sku": "FM-CAT-WRD-002",
+      "occurred": -7689420,
+      "delta": 16,
+      "document": "INV",
+      "suffix": "-WAREHOUSE",
+      "reason": "Opening balance entered after counting boxed stock."
+    },
+    {
+      "sku": "FM-CAT-WRD-004",
+      "occurred": -7689420,
+      "delta": 14,
+      "document": "INV",
+      "suffix": "-STOREROOM",
+      "reason": "Opening balance recorded from the storeroom tally."
+    },
+    {
+      "sku": "FM-CAT-WRD-005",
+      "occurred": -7689420,
+      "delta": 13,
+      "document": "INV",
+      "suffix": "-WAREHOUSE",
+      "reason": "Opening stock recorded from the warehouse count."
+    },
+    {
+      "sku": "FM-CAT-WRD-006",
+      "occurred": -7689420,
+      "delta": 12,
+      "document": "INV",
+      "suffix": "-SHOWROOM",
+      "reason": "Opening quantity verified against the shelf count."
+    },
+    {
+      "sku": "FM-CAT-WRD-007",
+      "occurred": -7689420,
+      "delta": 11,
+      "document": "INV",
+      "suffix": "-STOREROOM",
+      "reason": "Available stock brought forward from the inventory sheet."
+    },
+    {
+      "sku": "FM-CAT-CHR-001",
+      "occurred": -2563500,
+      "delta": 4,
+      "document": "GRN",
+      "suffix": "-A",
+      "reason": "New stock received from the workshop."
+    },
+    {
+      "sku": "FM-CAT-CHR-002",
+      "occurred": -2563500,
+      "delta": -2,
+      "document": "CC",
+      "suffix": "",
+      "reason": "Stock quantity corrected after a physical count of damaged display pieces."
+    },
+    {
+      "sku": "FM-CAT-SOF-007",
+      "occurred": -2563500,
+      "delta": 3,
+      "document": "GRN",
+      "suffix": "-B",
+      "reason": "Supplier delivery checked and added to the storeroom."
+    }
+  ],
+  "enquiries": [
+    {
+      "customer": 0,
+      "name": "သီရိအောင်",
+      "subject": "Desk clearance",
+      "body": "Could you tell me the clearance beneath the writing desk for an office chair?",
+      "status": "new",
+      "sent": -3920400,
+      "updated": -3920400
+    },
+    {
+      "customer": 2,
+      "name": "ဇင်မင်းထက်",
+      "subject": "Sofa fabric",
+      "body": "Are the cushion covers removable for washing?",
+      "status": "read",
+      "sent": -3488400,
+      "updated": -3487200
+    },
+    {
+      "customer": 4,
+      "name": "အောင်မြတ်သူ",
+      "subject": "Table height",
+      "body": "Which side tables would fit next to a low reading chair?",
+      "status": "archived",
+      "sent": -3056400,
+      "updated": -3055200
+    },
+    {
+      "customer": 6,
+      "name": "သူရကျော်",
+      "subject": "Chair dimensions",
+      "body": "Could you confirm the seat width and armrest height?",
+      "status": "new",
+      "sent": -2624400,
+      "updated": -2624400
+    },
+    {
+      "customer": 8,
+      "name": "နေမျိုးစိုး",
+      "subject": "Desk assembly",
+      "body": "Can the desktop and legs be carried separately up a narrow staircase?",
+      "status": "read",
+      "sent": -2192400,
+      "updated": -2191200
+    },
+    {
+      "customer": 10,
+      "name": "လင်းထက်အောင်",
+      "subject": "Shelf capacity",
+      "body": "Could you share the internal shelf dimensions? I would like to store files and a few books.",
+      "status": "archived",
+      "sent": -1760400,
+      "updated": -1759200
+    },
+    {
+      "customer": 12,
+      "name": "ကျော်စွာဝင်း",
+      "subject": "Colour sample",
+      "body": "Is there a photo of the wood finish in daylight?",
+      "status": "new",
+      "sent": -1328400,
+      "updated": -1328400
+    },
+    {
+      "customer": 14,
+      "name": "စိုးမင်းဦး",
+      "subject": "Doorway clearance",
+      "body": "What is the narrowest doorway the two-seater can pass through?",
+      "status": "read",
+      "sent": -896400,
+      "updated": -895200
+    },
+    {
+      "customer": 16,
+      "name": "အေးမြတ်နွယ်",
+      "subject": "Delivery to Mandalay",
+      "body": "Do you deliver to Chanayethazan, and how far ahead should I book a Saturday delivery?",
+      "status": "archived",
+      "sent": -464400,
+      "updated": -463200
+    },
+    {
+      "customer": 18,
+      "name": "ဝတ်မှုံဖြူ",
+      "subject": "Floor protectors",
+      "body": "Do the chairs come with felt pads? Our floor is polished wood.",
+      "status": "new",
+      "sent": -32400,
+      "updated": -32400
+    }
+  ]
+}

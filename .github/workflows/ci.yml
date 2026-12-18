@@ -1,0 +1,58 @@
+name: FurnishMe CI
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  php-syntax:
+    name: PHP syntax and offline tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+
+      - name: Set up PHP 8.2
+        uses: shivammathur/setup-php@7c071dfe9dc99bdf297fa79cb49ea005b9fcadbc # 2.37.1
+        with:
+          php-version: '8.2'
+          extensions: mbstring
+          coverage: none
+          tools: none
+
+      - name: Check tracked PHP syntax
+        shell: bash
+        run: |
+          php --version
+          git ls-files -z -- '*.php' ':(exclude,glob)**/vendor/**' > "$RUNNER_TEMP/php-files"
+          count=0
+          failed=0
+          while IFS= read -r -d '' file; do
+            count=$((count + 1))
+            if ! php -d error_reporting=-1 -l "$file"; then
+              failed=1
+            fi
+          done < "$RUNNER_TEMP/php-files"
+          echo "PHP files checked: $count"
+          if (( count == 0 || failed != 0 )); then
+            exit 1
+          fi
+
+      - name: Run offline application tests
+        shell: bash
+        run: |
+          php -d error_reporting=-1 tests/test-mmk-money.php
+          php -d error_reporting=-1 tests/test-catalogue-localization.php
+          php -d error_reporting=-1 tests/test-installation-profiles.php
+          php -d error_reporting=-1 tests/test-order-document-timestamps.php
+          php -d error_reporting=-1 tests/test-checkout-cart-intents.php
+          node --test tests/test-cart-request-recovery.mjs
