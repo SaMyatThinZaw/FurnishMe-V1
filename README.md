@@ -6,14 +6,50 @@ FurnishMe is a locally installable furniture storefront and administration syste
 - **Customers** manage their profile, check out by COD, view their own orders and print summaries and receipts. They can edit delivery details while an order is pending and unpaid.
 - **Administrators** manage products, categories and stock, import catalogue CSVs, review customers and messages, progress orders, record received COD and completed full cash refunds, and review Cash Activity and Business Analytics.
 
-## Instructor: Start Here
+## Recommended instructor installation: populated Docker evaluation
 
-1. **Choose an installation path.** The [Docker guide](docs/docker-installation.md) is the guided option if you have a running Docker Engine with Linux containers and Compose; it supplies the documented PHP and MariaDB environment. Choose the [PHP and XAMPP guide](docs/database-installation.md#xampp-on-windows) if you prefer a conventional Windows setup and can configure PHP, MariaDB and Apache. Both require a dedicated empty database, separate installer and runtime accounts, and a document root limited to `public/`.
-2. **Choose the initial data.** The default Clean installation creates your Admin account and an empty catalogue, with no Customer or business history. Add products through Admin or the [Category](docs/category-csv-import.md) and [Product](docs/product-csv-import.md) templates. For fictional sample records, follow the [optional evaluation guide](docs/synthetic-evaluation.md) during initial preparation of a separate empty target; it cannot be added to an already populated installation.
-3. **Test both roles.** Create your own Admin username, email and password in the private setup terminal. Register your own Customer account on the storefront, then use separate browser profiles to test Customer and Admin workflows. For a Clean installation, create a category and in-stock product before testing checkout.
-4. **Expect image placeholders.** Restricted furniture photographs are not included in this public repository, so missing images may display localized placeholders. See [Media Setup](media-setup.md) for details.
+Use Docker as the single recommended instructor path. It creates a separate
+fictional populated installation with your own private database secrets,
+your own first Administrator, sample Customers, orders and catalogues, and a
+free loopback port.
 
-**Prerequisites and troubleshooting:** Docker needs Linux containers, Compose and network access to build its images; conventional setup needs 64-bit PHP 8.2 or newer with the extensions and MariaDB described in the [requirements](docs/database-installation.md#requirements-and-startup). Use a free loopback port. For an interrupted setup, check the installation status and recovery guidance in the [Docker guide](docs/docker-installation.md#3-create-the-first-administrator-finalize-and-start-the-site) or [conventional guide](docs/database-installation.md#existing-databases-and-partial-installation); do not retry schema preparation on a nonempty target.
+Prerequisites: Docker Engine with Linux containers, the Compose v2 plugin,
+network access to the pinned PHP/MariaDB images and package repositories, and
+Docker Desktop with WSL 2 on Windows if using Docker Desktop. Extract or clone
+the source outside a web root. Keep this installation separate from every
+other FurnishMe project, database volume and port.
+
+Follow [Install the populated evaluation with Docker](docs/docker-installation.md)
+for the complete sequence:
+
+1. Choose a unique Compose project, for example `furnishme-evaluation`, and a
+   free loopback port. Use that project and port consistently.
+2. Create private 64-character database secrets and keep them with the named
+   volumes for the lifetime of the installation.
+3. Build the web image, start and verify the dedicated database, provision it,
+   and prepare `clean-mmk-v3` with `--evaluation`.
+4. Create the instructor's own Administrator in a private interactive terminal,
+   then finalize the Clean setup.
+5. Generate the fictional records, verify and retrieve five sample Customer
+   logins with the private recovery key, apply restricted runtime grants, and
+   start only the named web service.
+
+The exact command order is enforced by the implementation. Do not prepare,
+generate or provision grants in a different order, reuse an existing
+populated database, or omit the `--confirm-schema=furnishme_app` acknowledgment.
+
+**Sample credentials and media:** the generator creates no credential file.
+Keep the recovery key and retrieved Customer logins in an instructor-only
+password vault. Some original furniture photographs are absent from the public
+source and may display localized image fallbacks. The private media overlay is
+not required for the public populated installation. See
+[Media Setup](media-setup.md).
+
+**Maintenance/recovery reference:** A [Clean MMK installation](docs/database-installation.md)
+is available only for maintenance or recovery. It is intentionally not the
+recommended instructor path. Do not retry schema preparation on a nonempty
+target; use [Docker recovery guidance](docs/docker-installation.md#7-stop-or-resume)
+and preserve the exact project and volumes.
 
 ## Develop and verify
 

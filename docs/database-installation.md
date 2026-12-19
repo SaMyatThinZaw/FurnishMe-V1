@@ -1,7 +1,9 @@
-# Fresh FurnishMe installation
+# Maintenance/recovery reference: Fresh Clean FurnishMe installation
 
-This guide covers conventional PHP installation with an empty, dedicated MariaDB
-database. For containers, follow the [Docker installation guide](docker-installation.md).
+This guide is a maintenance and recovery reference for conventional PHP
+installation with an empty, dedicated MariaDB database. For instructors using
+the recommended public installation, follow the
+[populated Docker installation](docker-installation.md) instead.
 Clean MMK is the default and uses the identifier `clean-mmk-v3`. It creates twelve
 canonical application tables, their indexes and constraints, six immutability
 triggers and one installation marker. After finalization, the only application

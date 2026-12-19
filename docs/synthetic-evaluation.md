@@ -1,9 +1,13 @@
-# Optional sample-data installation
+# Fictional populated installation
 
-An ordinary `clean-mmk-v3` installation starts with one owner-created Admin
-and no business records. To load the fictional Myanmar furniture business,
-explicitly designate a separate empty installation for evaluation during
-the prepare step. Opening the storefront does not generate sample data.
+The Docker sequence in this guide is the recommended instructor installation.
+It prepares `clean-mmk-v3` with evaluation enabled, then adds fictional records
+to the same dedicated target. Opening the storefront does not generate sample
+data.
+
+Do not use an existing database, volume or project. Start only a new,
+separate evaluation project with its own database, upload and runtime volumes
+and a free loopback port.
 
 ## Prepare, generate and provision
 
