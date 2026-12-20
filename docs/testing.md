@@ -15,6 +15,7 @@ catalogue suite and its decoder subprocess.
 
 ```powershell
 php -d error_reporting=-1 tests/test-installation-profiles.php
+php -d error_reporting=-1 tests/test-evaluation-recovery.php
 php -d error_reporting=-1 tests/test-category-csv.php
 php -d error_reporting=-1 tests/test-category-csv-recovery.php
 php -d error_reporting=-1 tests/test-product-csv.php
@@ -45,9 +46,22 @@ query filters, cart and CSV operation reference across language switches.
 Record the installed Myanmar font and distinguish viewport emulation from
 physical devices.
 
-The current installation profile check runs in a clean source candidate.
+The installation profile check verifies the empty owner-only Clean contract.
+The evaluation recovery check uses private temporary files to exercise
+automatic key creation and reuse, concurrency, and an interrupted handoff.
 The document timestamp check uses synthetic Yangon order and payment times,
 a UTC refund that crosses midnight in Yangon, and invalid-value fallbacks.
+
+Verify the bundled storefront media from the repository root in PowerShell.
+The [media provenance manifest](media-provenance.csv) includes the generated
+assets and retained branding.
+
+```powershell
+Import-Csv docs/media-provenance.csv | ForEach-Object {
+    $hash = Get-FileHash -LiteralPath $_.path -Algorithm SHA256 -ErrorAction Stop
+    if ($hash.Hash -ne $_.sha256) { throw "Media hash mismatch for $($_.path)" }
+}
+```
 
 For guarded live Product CSV checks, prepare a dedicated disposable installation
 as described in the [Product import guide](product-csv-import.md). Use synthetic
@@ -130,6 +144,15 @@ database name and grants before writes. Only operate on the named fixture.
 These are the Class B suites with a Chromium executable argument. Use a
 local installation of Chrome or Chromium and the dedicated fixture profiles
 created by the harnesses.
+
+For instructor acceptance, use a new isolated
+[populated Docker evaluation](docker-installation.md) from the reviewed source.
+After creating the Administrator, generate the sample data locally and retrieve
+the five Customer logins from a separate maintenance container using the
+automatically stored recovery key. Check the Home slides and category icons,
+Shop and product details at desktop and mobile widths. Inspect the responsive
+image requests and verify that all 38 fixture image paths were assigned by
+generation. The bundled imagery requires no overlay or image service setup.
 
 For Admin Customers, use the disposable installation above and separate browser
 profiles for administrators and customers. At desktop and mobile widths, check

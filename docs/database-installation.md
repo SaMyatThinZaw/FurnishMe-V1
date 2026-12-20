@@ -4,6 +4,10 @@ This guide is a maintenance and recovery reference for conventional PHP
 installation with an empty, dedicated MariaDB database. For instructors using
 the recommended public installation, follow the
 [populated Docker installation](docker-installation.md) instead.
+That path uses the [bundled storefront media](../media-setup.md), generates the
+sample records locally, and manages its evaluation recovery key automatically.
+Both paths use credentials created by the instructor during first-Admin setup.
+
 Clean MMK is the default and uses the identifier `clean-mmk-v3`. It creates twelve
 canonical application tables, their indexes and constraints, six immutability
 triggers and one installation marker. After finalization, the only application

@@ -54,6 +54,8 @@ services:
       - source: db_installer
         target: db_password
     tmpfs: [/run/furnishme]
+    volumes:
+      - evaluation_recovery:/opt/furnishme/storage/evaluation-recovery
     networks: [database]
 
 networks:
@@ -65,6 +67,7 @@ volumes:
   database:
   uploads:
   runtime:
+  evaluation_recovery:
 
 secrets:
   db_root:

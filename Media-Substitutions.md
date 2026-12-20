@@ -1,8 +1,25 @@
 # FurnishMe media substitution history and local restoration
 
-The approved baseline replaced 47 withheld images with text-free placeholders. P45D.2 restores the exact original files locally; the historical replacement hashes below describe the approved baseline, not the current files. Local restoration does not authorize GitHub, archive or hosted distribution.
+## Current public release candidate
 
-The 47 rows retain the accepted P44C dispositions and provenance: 34 catalogue photos, five hero images and eight template images. The CC0 exception, compatibility images and project art remain unchanged. No licensing research was repeated. See [image credits](docs/image-credits.md) for unresolved rights.
+FDL-11F bundles the owner-approved FDL-11E generated media and retains the
+authorized FurnishMe branding. The [media provenance manifest](docs/media-provenance.csv)
+records the current bytes, including the generated compatibility images.
+The recommended [populated Docker evaluation](docs/docker-installation.md)
+uses these bundled assets directly.
+
+## Historical P44C substitutions and P45D.2 local restoration
+
+The approved P44C baseline replaced 47 withheld images with text-free
+placeholders. P45D.2 restored the exact originals in the private workspace.
+The hashes below record those original and placeholder bytes. Local
+restoration did not authorize GitHub, archive or hosted distribution.
+
+The 47 rows retain the accepted P44C dispositions and provenance for 34
+catalogue photos, five hero images and eight template images. The CC0
+exception, original compatibility images and project art were unchanged in
+that historical baseline. See [image credits](docs/image-credits.md) for
+the historical rights record.
 
 | Path | P44C disposition | Original SHA-256 | Baseline placeholder SHA-256 | Format |
 |---|---|---|---|---|

@@ -1,24 +1,33 @@
 # Furniture image credits and publication restrictions
 
-## FDL-08D original-media disposition
+## Bundled public storefront media
 
-Original FurnishMe brand artwork is included in the public source because the
-owner authorizes redistribution of branding they own. The existing localized
-fallback behavior remains for absent optional media.
+The owner approved the FDL-11E collection for inclusion in the public release
+candidate. The furniture, category icons and hero artwork are AI-generated
+with ChatGPT image generation. They illustrate the fictional catalogue.
+The [media provenance manifest](media-provenance.csv) records the origin and
+SHA-256 of all 131 replacement files and seven unchanged, owner-authorized
+FurnishMe branding files.
 
-The public source retains owned FurnishMe branding and all owner-authorized
-branding derivatives. Chair-7071 and all third-party furniture photography,
-template/category, Team and Blog imagery remain private or excluded. They are
-available only through the separate private educational overlay.
+All required media ships with the repository. The recommended
+[populated Docker evaluation](docker-installation.md) needs no private media
+overlay, manual image migration, external image service, or image API key.
+
+## Historical FDL-08D original-media disposition
+
+FDL-08D retained the owner-authorized FurnishMe branding and its derivatives.
+The public source excluded the original Chair-7071 and third-party furniture
+photography, template/category, Team and Blog imagery. The separate private
+educational overlay supplied certain originals for authorized local use.
 
 Educational use and free downloading are not treated as blanket public-source
 redistribution permission. Third-party photographs remain private unless a
 source-specific redistribution finding is documented.
 
-## P44C media clearance
+## Historical P44C media clearance
 
 Reviewed 2026-12-04 against the accepted P44B candidate. The assessment seed
-uses 35 catalogue JPEGs; five homepage hero WebPs derive from five of them.
+used 35 catalogue JPEGs. Five homepage hero WebPs derived from five of them.
 The [catalogue import record](catalog-image-import.md) preserves the imported
 filenames and output hashes. P44C technical evidence and the two path-level
 inclusion manifests are in the sanitized review ZIP. That ZIP is evidence, not
@@ -71,23 +80,24 @@ Eduardo Fin credit differ, and the recovered research did not verify an
 authoritative listing or contributor authority. Its side-table hero is held
 with it. See the P44C catalogue source inventory for exact rows and hashes.
 
-The two byte-identical `fm-tbl-002.jpg` compatibility copies are attributed
+The two historical byte-identical `fm-tbl-002.jpg` compatibility copies were attributed
 to Sebastian Morelli-Peyton. Recovered research identifies the official
 Unsplash photo page and standard Unsplash License; keep the optional credit
-when including them. These copies are not the active assessment side-table
-photo, which has a separate Pexels source. See the
+when including those originals. The historical active assessment side-table
+image had a separate Pexels source. See the
 [Unsplash source page](https://unsplash.com/photos/wooden-side-table-with-arched-cutout-and-plants-efhBw_BRimk),
 [Unsplash License](https://unsplash.com/license/) and
 [Unsplash Terms](https://unsplash.com/terms).
 
 ### Template archive images and official installation
 
-Eight active paths remain held because their exact embedded image rights were
-not established: `public/static/categories/icon-1.png` through
+Eight original assets remained held because their exact embedded image rights
+were unverified: `public/static/categories/icon-1.png` through
 `icon-5.png`, and `public/static/content/blog/blog-2.jpg`, `blog-4.jpg` and
-`blog-6.jpg`. The 58 unreferenced legacy archive paths are omitted from a
-fresh payload. Review stored image paths separately before omitting assets
-from an existing database.
+`blog-6.jpg`. The current public release candidate ships generated category
+icons at the five category paths. The retired Blog images and 58 unreferenced
+legacy archive paths are excluded. Review stored image paths separately
+before omitting assets from an existing database.
 
 The P45D.2 local branch restores the 47 original catalogue, hero and template
 images at their original paths. [Media-Substitutions.md](../Media-Substitutions.md)

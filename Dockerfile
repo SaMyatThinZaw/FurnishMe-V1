@@ -26,6 +26,7 @@ COPY --chmod=0755 deployment/docker/start-php.sh /usr/local/bin/furnishme-start
 
 RUN install -d -m 0750 -o root -g www-data storage storage/logs \
     && install -d -m 0700 -o www-data -g www-data storage/security storage/sessions storage/tmp \
+    && install -d -m 0700 -o root -g root storage/evaluation-recovery \
     && install -m 0600 -o www-data -g www-data /dev/null storage/logs/php-error.log \
     && install -d -m 0755 public/uploads \
     && install -d -m 0750 -o www-data -g www-data public/uploads/products \

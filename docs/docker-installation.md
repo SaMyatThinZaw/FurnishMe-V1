@@ -21,6 +21,11 @@ canonical `clean-mmk-v3` schema and staged installer/finalizer safeguards,
 including the existing preparation and runtime-grant scripts. Keep those
 scripts and do not bypass the exact order below.
 
+The Docker build copies the bundled storefront media from `public/static/`.
+The AI-generated imagery illustrates the fictional catalogue, and the
+existing authorized FurnishMe branding is included. No private media overlay,
+manual image migration, external image service, or image API key is needed.
+
 ## 1. Create private database credentials
 
 Create `.furnishme-secrets/` and place three different random 64-character hex
@@ -112,16 +117,16 @@ OPcache so it reads each route's PHP POST limit at request time.
 
 ## 4. Generate the fictional records and retrieve private Customer access
 
-Before generation, create a fresh 64-character lowercase hexadecimal recovery
-key in the private password vault. On Windows PowerShell, one local option is
-`openssl rand -hex 32`; on Windows where OpenSSL is not available,
-use a password manager that can generate exactly 32 random bytes represented as
-64 lowercase hexadecimal characters. Keep terminal transcripts and recordings off.
-Do not put this key in the Compose secrets, source tree or shell history.
+Only after `finish clean-mmk-v3` succeeds, run generation. It creates a
+cryptographically random recovery key automatically and stores it in the
+project's dedicated `evaluation_recovery` Docker volume, outside the public
+web root. Generation and credential retrieval require no key input. Only the
+maintenance service mounts that volume. The key is not
+printed, logged, or placed in source control, and separate `run --rm`
+maintenance containers reuse it.
 
-Only after `finish clean-mmk-v3` succeeds, run generation. The first prompt
-uses the private recovery key. A successful generation creates the fictional
-marker and business records in one transaction.
+A successful generation creates the fictional catalogue, sample Customers,
+transaction history and evaluation marker locally in one transaction.
 
 ```sh
 docker compose -p furnishme-evaluation run --rm maintenance php scripts/populate-demo.php generate --confirm-schema=furnishme_app
@@ -129,14 +134,20 @@ docker compose -p furnishme-evaluation run --rm -T maintenance php scripts/popul
 docker compose -p furnishme-evaluation run --rm maintenance php scripts/populate-demo.php credentials --confirm-schema=furnishme_app
 ```
 
-The `credentials` command requires a private interactive terminal and the same
-key used for generation. It prints five fictional Customer username/password
-logins from a verified commit; save them only in the instructor-only vault.
-Do not use terminal recordings or create a credential file.
+The `credentials` command requires a private interactive terminal. It uses
+the stored recovery key to verify the committed Customer password hashes, then
+prints five fictional Customer username/password logins; save them only in the
+instructor-only vault. Do not use terminal recordings or create a credential
+file. Keep the `evaluation_recovery` volume alongside the database volume
+while recovery or credential retrieval may be needed. Removing the project
+with `docker compose down -v` deletes it.
 
-If a generation command is interrupted, keep the same project, key and
-installer configuration, run `status`, and retry only as the status guidance
-below permits. Generation refuses a completed or nonempty target.
+If a generation command is interrupted, keep the same project, all its
+volumes, and installer configuration; run `status`, then retry generation only
+if it reports awaiting generation. If it reports complete, retrieve
+credentials. The atomic key-file publication preserves recovery if a process
+stops before the database transaction, and the database marker and advisory
+lock continue to prevent duplicate generation.
 
 ## 5. Apply runtime grants and start the website
 
@@ -158,9 +169,7 @@ three trigger grants. Apache serves `public/` at the URL root.
 Open `http://127.0.0.1:8088/` for the example port. If `8088` was occupied,
 use the exact `FURNISHME_WEB_PORT` value chosen above. Sign in to the
 instructor-created Administrator and use the private five-Customer handoff
-instead of registering new sample accounts. The public source may omit some
-original furniture photographs; affected products use the normal localized
-image fallback. See [Media Setup](../media-setup.md) and
+for the supplied sample accounts. See [Media Setup](../media-setup.md) and
 [synthetic evaluation data](synthetic-evaluation.md).
 
 ## 6. Verify or update an existing evaluation
@@ -188,18 +197,18 @@ docker compose -p furnishme-evaluation up -d --wait db
 docker compose -p furnishme-evaluation up -d --no-build web
 ```
 
-The named database, product upload and private runtime volumes survive a stop
-or web-container recreation. Startup and rebuild never seed the database. Preserve the volumes and their corresponding
-private secrets. PHP sessions, abuse counters and application logs live in
-the private runtime volume. V1.0 is intended for local portfolio use.
+The named database, product upload, private runtime and evaluation recovery
+volumes survive a stop or container recreation. Startup and rebuild never seed
+the database. Preserve the volumes and their corresponding private secrets.
+PHP sessions, abuse counters and application logs live in the private runtime
+volume. V1.0 is intended for local portfolio use.
 
 ## Maintenance/recovery reference: advanced empty Clean installation
 
 The conventional
 [Clean MMK installation guide](database-installation.md) documents a separate
-maintenance and recovery path that starts with no business records. It is not
-the instructor's main public path and should not replace this populated Docker
-sequence. Keep `clean-mmk-v3` and the staged installer/finalizer safeguards
+maintenance and recovery path that starts with no business records.
+Keep `clean-mmk-v3` and the staged installer/finalizer safeguards
 for approved empty installations and earlier-profile recovery. Do not prepare
 over a nonempty database or reuse the evaluation project and volumes for a
 different target.

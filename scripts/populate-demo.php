@@ -13,7 +13,7 @@ require_once __DIR__ . '/../app/config.php';
 require_once __DIR__ . '/../app/database.php';
 require_once __DIR__ . '/demo-scenario.php';
 require_once __DIR__ . '/demo-verification.php';
-require_once __DIR__ . '/private-terminal.php';
+require_once __DIR__ . '/evaluation-recovery.php';
 
 function demo_read_evaluation(PDO $pdo, array $config, string $root): array
 {
@@ -35,15 +35,6 @@ function demo_read_evaluation(PDO $pdo, array $config, string $root): array
         throw new RuntimeException('The evaluation completion marker is inconsistent.');
     }
     return $state;
-}
-
-function demo_read_key(): string
-{
-    $raw = read_maintenance_secret('Evaluation recovery key (64 lowercase hexadecimal characters): ');
-    if (!preg_match('/\A[0-9a-f]{64}\z/', $raw)) {
-        throw new RuntimeException('Use a randomly generated 64-character lowercase hexadecimal recovery key.');
-    }
-    return hex2bin($raw);
 }
 
 function demo_operation(string $evaluationId, string $key): string
@@ -111,7 +102,7 @@ try {
         if (!stream_isatty(STDOUT)) {
             throw new RuntimeException('Customer credential handoff requires a private interactive output terminal.');
         }
-        demo_handoff($pdo, $state, demo_read_key());
+        demo_handoff($pdo, $state, evaluation_recovery_key($root, false));
     } else {
         if ($complete) {
             throw new RuntimeException('Synthetic evaluation already committed. Use status or credentials.');
@@ -123,7 +114,7 @@ try {
         if ($owner === null || installation_archival_identity_exists($pdo, demo_reserved_identities(), $owner['username'], $owner['email'])) {
             throw new RuntimeException('The active first Administrator is missing or conflicts with a reserved evaluation identity.');
         }
-        $key = demo_read_key();
+        $key = evaluation_recovery_key($root, true);
         $operation = demo_operation($state['evaluation_id'], $key);
         $referenceText = $pdo->query('SELECT UTC_TIMESTAMP()')->fetchColumn();
         $reference = cashbook_read_utc_instant($referenceText);

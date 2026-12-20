@@ -10,8 +10,8 @@ FurnishMe is a locally installable furniture storefront and administration syste
 
 Use Docker as the single recommended instructor path. It creates a separate
 fictional populated installation with your own private database secrets,
-your own first Administrator, sample Customers, orders and catalogues, and a
-free loopback port.
+your own first Administrator, and a free loopback port. The installer generates
+sample Customers, catalogue records and transaction history locally.
 
 Prerequisites: Docker Engine with Linux containers, the Compose v2 plugin,
 network access to the pinned PHP/MariaDB images and package repositories, and
@@ -31,18 +31,22 @@ for the complete sequence:
 4. Create the instructor's own Administrator in a private interactive terminal,
    then finalize the Clean setup.
 5. Generate the fictional records, verify and retrieve five sample Customer
-   logins with the private recovery key, apply restricted runtime grants, and
-   start only the named web service.
+   logins, apply restricted runtime grants, and start only the named web
+   service. The recovery key is generated and retained automatically.
 
 The exact command order is enforced by the implementation. Do not prepare,
 generate or provision grants in a different order, reuse an existing
 populated database, or omit the `--confirm-schema=furnishme_app` acknowledgment.
 
-**Sample credentials and media:** the generator creates no credential file.
-Keep the recovery key and retrieved Customer logins in an instructor-only
-password vault. Some original furniture photographs are absent from the public
-source and may display localized image fallbacks. The private media overlay is
-not required for the public populated installation. See
+The generator creates no credential file.
+Keep the retrieved Customer logins in an instructor-only password vault and
+preserve the Docker recovery volume for as long as recovery is required. The
+recovery key requires no manual input.
+
+The repository bundles all required storefront media. AI-generated furniture
+imagery illustrates the fictional catalogue alongside the existing authorized
+FurnishMe branding. The Docker installation requires no private media overlay,
+manual image migration, external image service, or image API key. See
 [Media Setup](media-setup.md).
 
 **Maintenance/recovery reference:** A [Clean MMK installation](docs/database-installation.md)
@@ -66,15 +70,13 @@ php -d error_reporting=-1 tests/test-order-document-timestamps.php
 node --test tests/test-cart-request-recovery.mjs
 ```
 
-COD payment and full cash refunds are recorded by staff. Cash Activity reports those recorded events, using the configured tracking boundary when present. Product uploads need a PHP CLI with GD JPEG, PNG and WebP support. The local release was verified on Docker and on XAMPP with PHP 8.2 and MariaDB 10.4.
+COD payment and full cash refunds are recorded by staff. Cash Activity reports those recorded events, using the configured tracking boundary when present. Product uploads need a PHP CLI with GD JPEG, PNG and WebP support. The installation guides record the prior FDL-08B Docker and XAMPP verification.
 
 ## Source distribution
 
-The optional original local appearance is documented in
-[Media Setup](media-setup.md). The public source works with localized
-image fallbacks when optional third-party or restricted media are absent.
-Use [scripts/install-media.ps1](scripts/install-media.ps1) only with the
-separate owner-approved private overlay.
+Use the [media provenance manifest](docs/media-provenance.csv) to verify
+the bundled files. [Media Setup](media-setup.md) records the historical private
+overlay procedure for matching private releases.
 
 Use the [source distribution guide](docs/source-distribution.md) and [media permission record](docs/image-credits.md) before preparing a GitHub payload. Some original project images have unresolved redistribution rights and are excluded from the public source. Keep third-party notices with bundled assets and leave held assets out of distribution until cleared. FurnishMe has no general open-source licence at this stage. Public hosting is cancelled.
 

@@ -1,8 +1,15 @@
 # FurnishMe Catalog Image Import
 
-The assessment seed now uses all 35 imported paths. The historical assignment
-status below describes the original file-import operation. See [image credits](image-credits.md)
-for publication restrictions and the distinction between catalogue and legacy copies.
+The recommended [populated Docker evaluation](docker-installation.md) uses
+the bundled AI-generated catalogue illustrations at all 38 existing fixture
+paths, including the three historical inactive products. The 35 active
+products retain their existing image references. No manual image migration,
+private media overlay, external image service, or image API key is required.
+
+See the [media provenance manifest](media-provenance.csv) for current file
+hashes. The import record below covers the historical 35-photo operation
+and its file hashes. See [image credits](image-credits.md) for the original
+photos' publication restrictions.
 
 ## Historical import summary
 
@@ -19,7 +26,7 @@ checkout. Place only reviewed web derivatives in the documented public paths.
 - Product image assignments are **not yet completed**. The mapping CSV marks these rows `NOT ASSIGNED` and has blank product IDs and SKUs. This file import did not alter existing database image mappings or product records.
 - Provenance is recorded as provided by `image-mapping.csv`; no image credits or license claims are added here.
 
-## Imported files
+## Historically imported files
 
 | Category | Imported filename | Relative image path | Source filename | Import status | SHA-256 verification |
 |---|---|---|---|---|---|
