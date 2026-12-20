@@ -45,9 +45,14 @@ no additional privileges.
 
 ## Installer, maintenance and trigger definer
 
+The recommended [populated Docker evaluation](docker-installation.md) prepares
+the `clean-mmk-v3` foundation with evaluation enabled, creates the instructor's
+Administrator and finalizes Clean. It then generates fictional data and retrieves
+sample Customer credentials before applying restricted runtime grants and locking
+the installer. See the [evaluation guide](synthetic-evaluation.md) for the sequence.
+
 | Operation | Tested privileges and scope |
 | --- | --- |
-| Assessment profile | Same installer grants plus `CREATE TEMPORARY TABLES` on the dedicated schema for the seed's empty-catalogue guard. Revoke the temporary privilege after setup. |
 | Clean (`clean-mmk-v3`) | Temporary `CREATE, SELECT, INSERT, TRIGGER` on the dedicated application schema and `CREATE, UPDATE` on its `furnishme_installation` table. The installer creates all canonical tables and advances the installation stage. |
 | First `scripts/create-admin.php create` | The temporary installer grants cover this step. The application runtime remains unable to write role and activation fields. |
 | Read-only stock provenance checks after install | Use `scripts/migrate-stock-movements.php check-provenance` with application-schema `SHOW VIEW` and existing table `SELECT` for metadata. |
@@ -56,6 +61,14 @@ no additional privileges.
 Use a private maintenance checkout for the local PHP configuration that drives the installer, first-admin and stock scripts. The Cashbook migration runner takes an explicit target and separate credentials. Load them from the operator's private credential store and use its `check` mode to inspect the live definitions. Verify definer, SQL mode, charset and collations before maintenance. A subsequent migration can use a separate reviewed login, with privileges for its exact tables and operations. Keep any account referenced by an installed trigger until an approved DBA change replaces its definitions and verifies enforcement.
 
 Stock provenance and Cashbook migration **checks** passed on the freshly installed canonical schema. Historical `apply` paths and the installer path that creates the schema were outside this verification. Validate the particular migration and its required `CREATE` or `ALTER` on a copy of the matching baseline first. Binary logging can impose additional restrictions on trigger creation. Check the target policy with the DBA and keep those privileges out of the web account. [MariaDB GRANT](https://mariadb.com/docs/server/reference/sql-statements/account-management-sql-statements/grant) · [MariaDB SHOW CREATE TRIGGER](https://mariadb.com/docs/server/reference/sql-statements/administrative-sql-statements/show/show-create-trigger) · [MariaDB binary log settings](https://mariadb.com/docs/server/ha-and-performance/standard-replication/replication-and-binary-log-system-variables)
+
+### Private legacy reference
+
+The retired Assessment profile belongs to its matching private legacy release.
+Its historical seed used `CREATE TEMPORARY TABLES` on the dedicated schema for
+the empty-catalogue guard, in addition to that release's installer grants. Revoke
+the temporary privilege after setup. Follow the matching private release's
+instructions for legacy recovery.
 
 ## Provisioning example
 
@@ -74,7 +87,7 @@ GRANT SHOW VIEW ON furnishme_app.* TO 'furnishme_runtime'@'127.0.0.1';
 GRANT SELECT, INSERT (username, email, password_hash), UPDATE (username, updated_at)
   ON furnishme_app.users TO 'furnishme_runtime'@'127.0.0.1';
 GRANT SELECT (id, profile, stage)
-  ON furnishme_app.furnishme_installation TO 'furnishme_runtime'@'localhost';
+  ON furnishme_app.furnishme_installation TO 'furnishme_runtime'@'127.0.0.1';
 GRANT SELECT (id, currency, business_timezone, start_date, start_at_utc)
   ON furnishme_app.cashbooks TO 'furnishme_runtime'@'127.0.0.1';
 ```
